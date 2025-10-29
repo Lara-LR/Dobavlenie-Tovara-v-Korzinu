@@ -208,7 +208,7 @@ def add_first_product_to_cart():
             print("\n🔚 Закрываю браузер...")
             driver.quit()
             print("Браузер закрыт.")
-
+            
 if __name__ == "__main__":
     print("🎯 Начинаю автоматизацию добавления товара в корзину")
     print("=" * 60)
